@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Samrajya Technologies | Software Services & IT Solutions</title>
+  <meta name="description" content="Samrajya Technologies is a software services company offering web development, mobile apps, UI/UX, cloud, and maintenance solutions." />
+  <meta name="keywords" content="Samrajya Technologies, software company, IT services, web development, mobile app development, cloud consulting, UI UX design, India" />
+  <meta property="og:title" content="Samrajya Technologies | Software Services & IT Solutions" />
+  <meta property="og:description" content="We build reliable websites, mobile apps, and cloud solutions for growing businesses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a84ff'/%3E%3Cpath d='M20 65 L50 20 L80 65 Z' fill='white'/%3E%3C/svg%3E" />
+  <style>
+    :root{--bg:#0b1220;--card:#0f172a;--muted:#94a3b8;--text:#e2e8f0;--brand:#22c55e;--accent:#0ea5e9;--ring:#38bdf8;--shadow:0 10px 25px rgba(2,6,23,.35)}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;background:linear-gradient(180deg,#0b1220 0%,#0b1220 50%,#0b1b36 100%);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1120px;margin-inline:auto;padding:0 1rem}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.7);backdrop-filter:blur(10px);border-bottom:1px solid rgba(148,163,184,.15)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.75rem 0}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.2px}
+    .brand-logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#6ee7b7)}
+    .nav-links{display:flex;gap:1rem;align-items:center}
+    .nav-links a{padding:.5rem .8rem;border-radius:12px;color:#cbd5e1}
+    .nav-links a:hover{background:rgba(148,163,184,.12);color:#fff}
+    .cta{background:var(--brand);color:#041318;padding:.6rem 1rem;border-radius:12px;font-weight:700;box-shadow:var(--shadow)}
+    .menu-btn{display:none;background:transparent;border:1px solid rgba(148,163,184,.2);border-radius:12px;padding:.5rem}
+    @media (max-width: 860px){
+      .nav-links{display:none}
+      .menu-btn{display:inline-flex}
+      #mobile{display:none;position:fixed;inset:60px 12px auto 12px;background:var(--card);border:1px solid rgba(148,163,184,.15);border-radius:16px;padding:12px;box-shadow:var(--shadow)}
+      #mobile a{display:block;padding:.9rem;border-radius:12px;color:#cbd5e1}
+      #mobile a:hover{background:rgba(148,163,184,.12);color:#fff}
+    }
+    .hero{padding:64px 0 24px}
+    .tag{display:inline-flex;gap:.5rem;align-items:center;padding:.35rem .6rem;border-radius:999px;border:1px solid rgba(148,163,184,.25);color:#bfdbfe;background:rgba(14,165,233,.12)}
+    .grid-2{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+    @media (max-width: 860px){.grid-2{grid-template-columns:1fr}}
+    h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.1;margin:.6rem 0 1rem}
+    .lead{font-size:1.05rem;color:var(--muted);max-width:58ch}
+    .buttons{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.75rem 1rem;border-radius:14px;border:1px solid rgba(148,163,184,.25);background:rgba(148,163,184,.08);color:#e5e7eb}
+    .btn:hover{background:rgba(148,163,184,.18)}
+    .btn.primary{background:var(--accent);border-color:transparent;color:#071625}
+    .card{background:var(--card);border:1px solid rgba(148,163,184,.15);border-radius:18px;padding:1.2rem;box-shadow:var(--shadow)}
+    .section{padding:56px 0}
+    .section h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 12px}
+    .muted{color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(12,1fr);gap:1rem}
+    .service{grid-column:span 4}
+    @media (max-width: 960px){.service{grid-column:span 6}}
+    @media (max-width: 640px){.service{grid-column:span 12}}
+    .service h3{margin:.6rem 0 .3rem}
+    .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+    @media (max-width:760px){.kpi{grid-template-columns:repeat(2,1fr)}}
+    .kpi .card{display:flex;flex-direction:column;gap:.3rem;align-items:flex-start}
+    .kpi .num{font-size:1.6rem;font-weight:800}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+    @media (max-width:900px){.process{grid-template-columns:repeat(2,1fr)}}
+    .step .dot{width:28px;height:28px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--brand));display:grid;place-items:center;color:#001927;font-weight:800}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    @media (max-width:900px){.projects{grid-template-columns:1fr}}
+    .badge{display:inline-flex;align-items:center;gap:.35rem;padding:.25rem .5rem;border:1px solid rgba(148,163,184,.25);border-radius:999px;font-size:.8rem;color:#bae6fd}
+    .stack{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+    .stack span{font-size:.8rem;background:rgba(148,163,184,.12);border:1px solid rgba(148,163,184,.2);padding:.35rem .6rem;border-radius:999px;color:#cbd5e1}
+    .cta-band{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;border-left:3px solid var(--accent)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    @media (max-width:860px){.contact{grid-template-columns:1fr}}
+    form input,form textarea{width:100%;padding:.9rem;border-radius:14px;border:1px solid rgba(148,163,184,.22);background:#0b1429;color:var(--text)}
+    form textarea{min-height:140px}
+    form .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    @media (max-width:640px){form .row{grid-template-columns:1fr}}
+    form button{all:unset;cursor:pointer;background:var(--brand);color:#041318;padding:.9rem 1.2rem;border-radius:14px;font-weight:800;text-align:center}
+    footer{padding:28px 0 40px;border-top:1px solid rgba(148,163,184,.15);margin-top:40px}
+    .foot{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:1rem}
+    @media (max-width:900px){.foot{grid-template-columns:1fr}}
+    .social{display:flex;gap:.6rem}
+    .chip{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .6rem;border-radius:999px;border:1px solid rgba(148,163,184,.25);color:#cbd5e1}
+    .notice{font-size:.85rem;color:#93c5fd}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Samrajya Technologies",
+    "url": "https://example.com",
+    "logo": "https://example.com/logo.png",
+    "sameAs": ["https://www.instagram.com/samrajyatechnologies"],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "email": "hello@samrajyatech.com",
+      "telephone": "+91-90000-00000"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand" aria-label="Samrajya Technologies home">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span>Samrajya <span style="color:var(--accent)">Technologies</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#industries">Industries</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="cta">Get Quote</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+    <div id="mobile" class="container" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="cta" style="display:inline-block;margin:.5rem 0;">Get Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero container">
+    <span class="tag">🚀 Software Services that scale with you</span>
+    <div class="grid-2">
+      <div>
+        <h1>We design, build, and launch <span style="color:var(--brand)">web & mobile</span> solutions for business growth.</h1>
+        <p class="lead">From idea to deployment, we deliver robust apps, modern websites, and cloud-native platforms. Transparent pricing, fast iterations, and long‑term support.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#contact">Get a Free Proposal →</a>
+          <a class="btn" href="#projects">See Case Studies</a>
+        </div>
+        <div class="kpi">
+          <div class="card"><span class="num">30+ </span><span class="muted">Projects Delivered</span></div>
+          <div class="card"><span class="num">12+ </span><span class="muted">Active Clients</span></div>
+          <div class="card"><span class="num"><span aria-hidden="true">⏱️</span> 2–4 wks</span><span class="muted">MVP Timeline</span></div>
+          <div class="card"><span class="num">99.9%</span><span class="muted">Uptime on Managed Sites</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <div class="cta-band">
+            <h3 style="margin:0">Free Project Audit</h3>
+            <p class="muted" style="margin:0">Send us your idea or existing codebase. We’ll reply with scope, timeline, and quote.</p>
+            <a class="btn primary" href="mailto:hello@samrajyatech.com?subject=Project%20Audit%20Request">Email: hello@samrajyatech.com</a>
+            <a class="btn" href="https://wa.me/919000000000" target="_blank" rel="noopener">WhatsApp Chat</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section container">
+    <h2>Services</h2>
+    <p class="muted">Full‑stack development and end‑to‑end delivery.</p>
+    <div class="services">
+      <article class="service card">
+        <span class="badge">Web Development</span>
+        <h3>Modern Websites & Portals</h3>
+        <p class="muted">Responsive sites, CMS, landing pages, and dashboards with performance built‑in.</p>
+        <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Django</span><span>React</span></div>
+      </article>
+      <article class="service card">
+        <span class="badge">Mobile Apps</span>
+        <h3>Android & iOS Apps</h3>
+        <p class="muted">Cross‑platform apps with offline support, notifications, and secure auth.</p>
+        <div class="stack"><span>Flutter</span><span>React Native</span><span>Firebase</span></div>
+      </article>
+      <article class="service card">
+        <span class="badge">Cloud & DevOps</span>
+        <h3>Cloud Deployments & CI/CD</h3>
+        <p class="muted">AWS, Docker, GitHub Actions, monitoring, and zero‑downtime releases.</p>
+        <div class="stack"><span>AWS</span><span>Docker</span><span>NGINX</span><span>GitHub Actions</span></div>
+      </article>
+      <article class="service card">
+        <span class="badge">UI/UX</span>
+        <h3>Design Systems & Prototypes</h3>
+        <p class="muted">Wireframes, style guides, and interactive prototypes your users love.</p>
+        <div class="stack"><span>Figma</span><span>Design Tokens</span></div>
+      </article>
+      <article class="service card">
+        <span class="badge">API & Integrations</span>
+        <h3>Secure APIs & Payments</h3>
+        <p class="muted">REST/GraphQL, Razorpay/Stripe, CRM/ERP integrations, and webhooks.</p>
+        <div class="stack"><span>REST</span><span>GraphQL</span><span>Stripe</span><span>Razorpay</span></div>
+      </article>
+      <article class="service card">
+        <span class="badge">Care Plans</span>
+        <h3>Maintenance & Support</h3>
+        <p class="muted">Backups, updates, SLA monitoring, and enhancements on monthly plans.</p>
+        <div class="stack"><span>24×7</span><span>SLA</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section id="industries" class="section container">
+    <h2>Industries</h2>
+    <p class="muted">We understand domain workflows and compliance.</p>
+    <div class="services">
+      <div class="service card"><h3>Real Estate</h3><p class="muted">Listings, search filters, lead capture, and maps.</p></div>
+      <div class="service card"><h3>Retail & E‑Commerce</h3><p class="muted">Catalogs, carts, payments, and analytics.</p></div>
+      <div class="service card"><h3>Education</h3><p class="muted">LMS, exams, student portals, and video integrations.</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section container">
+    <h2>Case Studies</h2>
+    <p class="muted">A few recent wins.</p>
+    <div class="projects">
+      <article class="card">
+        <span class="badge">Real Estate</span>
+        <h3>Property Portal with Maps</h3>
+        <p class="muted">Search by location, BHK, and price with instant results and WhatsApp leads.</p>
+        <div class="stack"><span>Django</span><span>PostgreSQL</span><span>Leaflet</span></div>
+      </article>
+      <article class="card">
+        <span class="badge">Retail</span>
+        <h3>Headless E‑Commerce</h3>
+        <p class="muted">Lightning‑fast storefront + secure payments; 38% increase in conversions.</p>
+        <div class="stack"><span>Next.js</span><span>Stripe</span><span>Redis</span></div>
+      </article>
+      <article class="card">
+        <span class="badge">EdTech</span>
+        <h3>Exam & Results Portal</h3>
+        <p class="muted">Role‑based dashboards and automated results emailing.</p>
+        <div class="stack"><span>React</span><span>Node</span><span>MongoDB</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container">
+    <h2>About Us</h2>
+    <div class="services">
+      <div class="service card" style="grid-column:span 8">
+        <h3>Small team. Strong results.</h3>
+        <p class="muted">We’re an India‑based software studio focused on practical solutions and long‑term partnerships. We work in short sprints with clear communication and demos every week.</p>
+        <ul class="muted">
+          <li>✔ Transparent fixed‑price or time‑and‑material.</li>
+          <li>✔ Source code on your GitHub from day one.</li>
+          <li>✔ Security‑first development and backups.</li>
+        </ul>
+      </div>
+      <div class="service card" style="grid-column:span 4">
+        <h3>Tech Stack</h3>
+        <div class="stack">
+          <span>HTML</span><span>CSS</span><span>JS</span><span>React</span><span>Django</span><span>Node</span><span>Flutter</span><span>AWS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section container">
+    <h2>Contact</h2>
+    <div class="contact">
+      <form class="card" onsubmit="return submitForm(event)">
+        <div class="row">
+          <div>
+            <label for="name" class="muted">Your Name</label>
+            <input id="name" name="name" placeholder="Full name" required />
+          </div>
+          <div>
+            <label for="email" class="muted">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="phone" class="muted">Phone/WhatsApp</label>
+            <input id="phone" name="phone" placeholder="+91‑XXXXXXXXXX" />
+          </div>
+          <div>
+            <label for="service" class="muted">Service</label>
+            <input id="service" name="service" placeholder="e.g., Website, App, Cloud" />
+          </div>
+        </div>
+        <div>
+          <label for="message" class="muted">Project Brief</label>
+          <textarea id="message" name="message" placeholder="Tell us about your idea…" required></textarea>
+        </div>
+        <button type="submit">Send Request</button>
+        <p id="formNote" class="notice" role="status" aria-live="polite" style="display:none">Sending…</p>
+      </form>
+      <div class="card">
+        <h3>Visit Us</h3>
+        <p class="muted">Samrajya Technologies<br/>Pune, Maharashtra, India</p>
+        <p><a class="btn" href="https://maps.google.com?q=Samrajya%20Technologies%20Pune" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        <h3>Reach Out</h3>
+        <div class="social">
+          <a class="chip" href="mailto:hello@samrajyatech.com">✉ Email</a>
+          <a class="chip" href="https://wa.me/919000000000" target="_blank" rel="noopener">🟢 WhatsApp</a>
+          <a class="chip" href="https://instagram.com/" target="_blank" rel="noopener">📸 Instagram</a>
+          <a class="chip" href="https://github.com/" target="_blank" rel="noopener">💻 GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="brand">
+          <span class="brand-logo"></span>
+          <strong>Samrajya <span style="color:var(--accent)">Technologies</span></strong>
+        </div>
+        <p class="muted">We build reliable software so you can focus on your business.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul class="muted" style="list-style:none;padding:0">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="muted" style="list-style:none;padding:0">
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form onsubmit="return subscribe(event)">
+          <input id="subEmail" type="email" placeholder="Your email" required style="margin-bottom:.6rem" />
+          <button class="btn primary" type="submit">Subscribe</button>
+          <p id="subNote" class="notice" role="status" aria-live="polite" style="display:none">Thanks! Please check your inbox.</p>
+        </form>
+      </div>
+    </div>
+    <div class="container" style="margin-top:16px;color:#94a3b8;font-size:.9rem">© <span id="year"></span> Samrajya Technologies. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const btn = document.getElementById('menuBtn');
+    const mobile = document.getElementById('mobile');
+    btn?.addEventListener('click', ()=>{
+      const visible = getComputedStyle(mobile).display !== 'none';
+      mobile.style.display = visible ? 'none' : 'block';
+      btn.setAttribute('aria-label', visible ? 'Open menu' : 'Close menu');
+    });
+
+    // Contact form (mailto fallback + WhatsApp prefill)
+    function submitForm(e){
+      e.preventDefault();
+      const note = document.getElementById('formNote');
+      note.style.display = 'block';
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const service = document.getElementById('service').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const body = encodeURIComponent(`Name: ${name}%0AEmail: ${email}%0APhone: ${phone}%0AService: ${service}%0A%0A${message}`);
+      // Change to your real email/number
+      const mailto = `mailto:hello@samrajyatech.com?subject=New%20Project%20Enquiry%20from%20${encodeURIComponent(name)}&body=${body}`;
+      const whatsapp = `https://wa.me/919000000000?text=${body}`;
+
+      // Try WhatsApp if available; otherwise open email
+      if (/Mobi|Android/i.test(navigator.userAgent)){
+        window.open(whatsapp, '_blank');
+      } else {
+        window.location.href = mailto;
+      }
+      setTimeout(()=> note.textContent = 'Thanks! We will get back within 24 hours.', 800);
+      return false;
+    }
+
+    // Newsletter
+    function subscribe(e){
+      e.preventDefault();
+      document.getElementById('subNote').style.display = 'block';
+      return false;
+    }
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

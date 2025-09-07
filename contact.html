@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samrajya Real Estate(Sol-Selling)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+      
+      .navbar {
+  background: #ffcc00 !important; /* Gold */
+}
+.navbar .nav-link {
+  color: #002855 !important; /* Dark Blue text */
+}
+
+
+   .navbar-brand {
+  margin-right: auto;  /* Pushes it to left */
+  display: flex;
+  align-items: left; /* Centers logo vertically */
+}
+
+.navbar-brand img {
+  height: 100px;  /* Adjust logo size */
+  width: 150px;
+}
+   
+
+
+
+
+
+
+
+
+
+    .navbar {
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .navbar-brand img {
+      height: 60px;
+    }
+    .nav-link {
+      font-weight: 500;
+      color: #002855 !important;
+      margin: 0 8px;
+    }
+    .nav-link:hover {
+      color: #d9232d !important;
+    }
+    .inquiry-btn {
+      margin-right: 15px;
+      font-weight: 500;
+    }
+    .phone-btn {
+      background: #3577ff;
+      color: white;
+      border-radius: 6px;
+      padding: 8px 16px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .phone-btn:hover {
+      background: #245adb;
+      color: #fff;
+    }
+
+
+
+
+
+    
+  #heroCarousel .carousel-item img {
+    height: 500px;   /* Change to 400px, 350px as per your need */
+    object-fit: cover; /* Keeps image aspect ratio */
+  }
+
+  /* Adjust caption position */
+  #heroCarousel .carousel-caption {
+    bottom: 100px; /* Move caption up/down */
+  }
+
+
+
+   #heroCarousel .carousel-caption h2 {
+    color: #ffcc00;          /* Gold color */
+    font-size: 2.5rem;       /* Bigger font */
+    font-weight: bold;       /* Bold text */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7); /* Glow effect */
+    font-family: 'Poppins', sans-serif; /* Custom font */
+  }
+
+  /* Small heading */
+  #heroCarousel .carousel-caption h5 {
+    color: #ffffff;          /* White */
+    font-size: 1.2rem;
+    font-style: italic;      /* Italic */
+    text-transform: uppercase; /* ALL CAPS */
+  }
+
+  /* Paragraph text */
+  #heroCarousel .carousel-caption p {
+    color: #f1f1f1;          /* Light grey */
+    font-size: 1rem;
+    line-height: 1.5;
+    font-family: 'Roboto', sans-serif;
+  }
+
+  /* Optional: background behind text */
+  #heroCarousel .carousel-caption {
+    background: rgba(0, 0, 0, 0.4); /* semi-transparent black */
+    padding: 15px;
+    border-radius: 10px;
+    display: inline-block;
+  }
+
+  .footer {
+  background: #fff;
+  padding: 40px 20px;
+  border-top: 1px solid #ddd;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer-about .footer-logo {
+  width: 150px; /* Increase/decrease size */
+  margin-bottom: 10px;
+}
+
+.footer h4 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.footer p, 
+.footer a {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer a:hover {
+  color: blue;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  text-decoration: none;
+}
+
+.social-icons a {
+  margin-right: 10px;
+  font-size: 18px;
+  color: #007bff;
+}
+
+.social-icons a:hover {
+  color: #000;
+}
+
+.time {
+  color: blue;
+  font-weight: bold;
+}
+
+.whatsapp-buttons {
+  position: fixed;
+  right: 20px;
+  bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.whatsapp-buttons img {
+  width: 50px;
+  height: 50px;
+}
+
+
+.card-img-top {
+  width: 100%;
+  height: 250px;   /* same value = square */
+  object-fit: cover;
+}
+
+
+/* Footer background and text color */
+.footer {
+    background-color: #1a1a1a; /* dark background */
+    color: #ffffff; /* white text */
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Footer links */
+.footer a {
+    color: #ffcc00; /* change link color */
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #ffffff; /* change color on hover */
+}
+
+/* Footer headings */
+.footer h4 {
+    color: #ffffff; /* heading color */
+    margin-bottom: 15px;
+}
+
+/* Social icons */
+.footer .social-icons a {
+    color: #ffffff; /* icon color */
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.footer .social-icons a:hover {
+    color: #ffcc00; /* icon hover color */
+}
+
+/* Footer paragraph spacing */
+.footer p {
+    margin-bottom: 10px;
+}
+
+.whatsapp-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.whatsapp-buttons img {
+  width: 50px; /* adjust size */
+  height: 50px;
+  cursor: pointer;
+}
+
+
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand" href="index.html">
+      <img src="images/samrajya Logo.png" alt="Samrajya Real Estate">
+    </a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="Construction.html">Construction</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="plotsDropdown" role="button" data-bs-toggle="dropdown">
+            Plots
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Residential Plots</a></li>
+            <li><a class="dropdown-item" href="#">Commercial Plots</a></li>
+            <li><a class="dropdown-item" href="#">Agriculture Plot</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <!-- Right Side Buttons -->
+      
+
+      <li class="nav-item">
+      <!-- <a class="nav-link btn btn-primary text-white px-3" href="inquiry.html">Get Inquiry</a> -->
+      <a href="inquiry.html" class="btn btn-primary">Get Inquiry</a>
+     </li>
+
+
+
+
+      <a href="tel:9373366089" class="phone-btn">
+        <i class="bi bi-telephone"></i> 9373366089
+      </a>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- FontAwesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+<!-- Middle Section with Image and Text -->
+<section class="position-relative text-center my-5">
+  <!-- Background Image -->
+  <img src="images/contact.jpg" alt="Contact Us" class="img-fluid w-100" style="max-height: 500px; object-fit: cover;">
+
+  <!-- Overlay Text -->
+  <div class="position-absolute top-50 start-50 translate-middle text-white">
+    <h2 class="fw-bold display-5">We’d Love to Hear From You</h2>
+    <p class="lead">Contact Samrajya Real Estate for your dream property today!</p>
+  </div>
+</section>
+
+
+
+
+<!-- Contact Section -->
+<section id="contact" class="py-5" style="background-color: #f5f5f5;">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row justify-content-center">
+
+      <!-- Email -->
+      <div class="col-md-6 mb-3 d-flex align-items-center">
+        <i class="fas fa-envelope fa-2x me-3"></i>
+        <p><strong>Email:</strong> <a href="mailto:info@samrajyaestate5@gmail.com">samrajyaestate5@gmail.com</a></p>
+      </div>
+
+      <!-- Phone -->
+      <div class="col-md-6 mb-3 d-flex align-items-center">
+        <i class="fas fa-phone fa-2x me-3"></i>
+        <p><strong>Phone:</strong> 8169503647 / 9373366089</p>
+      </div>
+
+      <!-- Address -->
+      <div class="col-md-6 mb-3 d-flex align-items-center">
+        <i class="fas fa-map-marker-alt fa-2x me-3"></i>
+        <p><strong>Address:</strong> Gat No .208/1,Khandala,Dist.Satara Pin-412 802</p>
+      </div>
+
+      <!-- Location Map -->
+      <div class="col-md-6 mb-3">
+       <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.688364696792!2d73.8333!3d18.0489!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc26fcfcb2d62d9%3A0x9c8f82c89c7e5b7e!2sKhandala%2C%20Satara%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1696591111111!5m2!1sen!2sin" 
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FontAwesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+<!-- Footer Section -->
+<footer class="footer bg-dark text-light py-5">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Logo & About -->
+      <div class="col-lg-3 col-md-6">
+        <img src="images/samrajya Logo.png" alt="Samrajya Logo" class="img-fluid mb-3" style="max-width: 150px;">
+        <p>
+          <strong>Samrajya Real Estate</strong> is dedicated to delivering quality, innovation, and sustainable projects.
+        </p>
+        <p>
+          <strong>Working Hours:</strong><br>
+          Monday - Sunday <br>
+          <span class="time">09:00 AM - 06:00 PM</span>
+        </p>
+      </div>
+
+      <!-- Helpful Links -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Helpful Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="about.html" class="text-light text-decoration-none">About Our Company</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact Us</a></li>
+          <li><a href="office.html" class="text-light text-decoration-none">Visit Our Office</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Contact Info</h5>
+        <p><i class="fas fa-envelope"></i> 
+          <a href="mailto:info@samrajyaestate5@gmail.com" class="text-light text-decoration-none">
+            info@samrajyaestate5@gmail.com
+          </a>
+        </p>
+        <p><i class="fas fa-map-marker-alt"></i> Gat No.208/1, Khandala, Dist. Satara, Pin-412802</p>
+        <p><i class="fas fa-phone"></i> 8169503647</p>
+        <p><i class="fas fa-mobile-alt"></i> 9373366089</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-light"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="text-light"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div class="col-lg-3 col-md-6">
+        <h5>Services</h5>
+        <ul class="list-unstyled">
+          <li><a href="Construction.html" class="text-light text-decoration-none">Construction</a></li>
+          <li><a href="Residential Plots.html" class="text-light text-decoration-none">Residential Plots</a></li>
+          <li><a href="Commercial Plots.html" class="text-light text-decoration-none">Commercial Plots</a></li>
+          <li><a href="Agriculture Plot.html" class="text-light text-decoration-none">Agriculture Plots</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp & Call Floating Buttons -->
+<div class="position-fixed bottom-0 end-0 m-3 d-flex flex-column gap-2">
+  <a href="https://wa.me/9373366089" target="_blank">
+    <img src="images/whatsapp.avif" alt="WhatsApp" style="width:50px;height:50px;">
+  </a>
+  <a href="tel:8169503647" target="_blank">
+    <img src="images/call.jpg" alt="Call" style="width:50px;height:50px;">
+  </a>
+</div>
+
+<!-- FontAwesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+
+<!-- FontAwesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</body>
+</html>
